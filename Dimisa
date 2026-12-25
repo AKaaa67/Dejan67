@@ -3,8 +3,7 @@ int main{}
 {
 
 printf("Dobro dosli \n");
-
-printf("Dobro dosli \n");
+printf("Dobrar dan \n");
 return 0;
 }
 
